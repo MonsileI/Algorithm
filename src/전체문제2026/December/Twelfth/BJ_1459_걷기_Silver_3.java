@@ -1,4 +1,4 @@
-package 전체문제2026.December.Twefth;
+package 전체문제2026.December.Twelfth;
 
 import java.util.*;
 import java.io.*;
